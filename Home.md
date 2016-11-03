@@ -1,6 +1,6 @@
 Welcome to the OMSB wiki!
 
-エンコードはShift-JISとする。[issue #3](https://github.com/M2O-Workshop/OMSB/issues/2)
+エンコードはShift-JISとする。[issue #2](https://github.com/M2O-Workshop/OMSB/issues/2)
 
 ***
 ### GitHubにおける各種ドキュメントの記法について
